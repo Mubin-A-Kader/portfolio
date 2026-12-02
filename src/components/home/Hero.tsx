@@ -46,6 +46,22 @@ export function Hero() {
             {hero.secondaryCta.label}
           </Button>
         </div>
+
+        <figure className="mt-16 overflow-hidden rounded-lg border border-line bg-ink-raised sm:mt-20">
+          <video
+            src="/home-reel.mp4"
+            poster="/home-reel-poster.jpg"
+            aria-label="Showreel"
+            width={1280}
+            height={720}
+            autoPlay
+            muted
+            loop
+            playsInline
+            preload="metadata"
+            className="aspect-video h-auto w-full object-cover"
+          />
+        </figure>
       </Container>
     </section>
   );
